@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Trần Hữu Vĩ LGBT</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3, #a18cd1);
+    overflow: hidden;
+}
+
+.card {
+    width: 90%;
+    max-width: 450px;
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(12px);
+    border: 2px solid white;
+    box-shadow: 0 10px 40px #0003;
+    animation: appear 1s ease;
+}
+
+h1 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.name {
+    font-size: 32px;
+    font-weight: bold;
+    color: #fff176;
+    margin-bottom: 15px;
+}
+
+.cake {
+    font-size: 90px;
+    animation: bounce 1.5s infinite;
+}
+
+p {
+    color: white;
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+button {
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #ff4081;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: scale(1.1);
+    background: #ff1744;
+}
+
+#message {
+    display: none;
+    color: white;
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+@keyframes bounce {
+    50% { transform: translateY(-15px); }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.balloon {
+    position: absolute;
+    bottom: -100px;
+    font-size: 40px;
+    animation: fly 8s linear infinite;
+}
+
+@keyframes fly {
+    to {
+        transform: translateY(-120vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>🎉 HAPPY BIRTHDAY 🎉</h1>
+
+    <div class="name">Trần Hữu Vĩ</div>
+
+    <div class="cake">🎂</div>
+
+    <p>
+        Sinh nhật vui vẻ nha<br>
+        Chúc bạn tuổi mới thật nhiều niềm vui,<br>
+        luôn mạnh khỏe, học giỏi và thành công.<br>
+        Mong mọi điều tốt đẹp nhất đến với bạn!
+    </p>
+
+    <button onclick="showMessage()">
+        🎁 Nhận lời chúc
+    </button>
+
+    <div id="message">
+        💖 Chúc Vĩ luôn vui vẻ, hạnh phúc!<br>
+        Sinh nhật thật đáng nhớ nhé! 🎊
+    </div>
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("message").style.display = "block";
+}
+
+for (let i = 0; i < 20; i++) {
+    let b = document.createElement("div");
+    b.className = "balloon";
+    b.innerHTML = ["🎈", "🎉", "✨", "🎊"][i % 4];
+    b.style.left = Math.random() * 100 + "vw";
+    b.style.animationDelay = Math.random() * 8 + "s";
+    document.body.appendChild(b);
+}
+</script>
+
+</body>
+</html>
